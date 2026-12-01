@@ -6,8 +6,98 @@ METHOD:PUBLISH
 X-WR-CALNAME:Politik & Gesellschaft – Sachsen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
+UID:7dbf53dc8841d2a2740dcb40@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:[Chemnitz] Irena Valls: Was einmal wichtiger war als wir
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Irena Valls (Autorin) Eine Veranstaltung der Professur Kult
+ ureller und Sozialer Wandel der Technischen Universität Chemnitz in Zusam
+ menarbeit mit der Vertretung der Regierung von Katalonien in Deutschland\,
+  dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen. Mit ihr
+ em 2026 veröffentlichten Roman Was einmal wichtiger war als wir erzählt 
+ Irena Valls eine mitreißende Familiengeschichte vor dem Panorama des 20. 
+ Jahrhunderts. Im Zentrum stehen Pablo und Milena – zwei Menschen\, deren
+  Lebenswege von politischen Überzeugungen\, Hoffnung und Enttäuschung ge
+ zeichnet sind. Pablo wird 1917 in einer armen Familie in Spanien geboren\,
+  sein Vater ist Sozialdemokrat und Tagelöhner\, seine Mutter gläubig. Fr
+ üh schließt er sich der kommunistisc\n\nQuelle: https://sachsen.rosalux.
+ de/veranstaltung/es_detail/SNV5Q/irena-valls-was-einmal-wichtiger-war-als-
+ wir?cHash=52619de79b71d4469434e8253048c602
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/SNV5Q/irena-valls-wa
+ s-einmal-wichtiger-war-als-wir?cHash=52619de79b71d4469434e8253048c602
+END:VEVENT
+BEGIN:VEVENT
+UID:bbbd08aa5134fe805c96d2fe@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:[Chemnitz] In Erinnerung an Núria Quevedo
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Karlheinz Mund (Dokumentarfilmregisseur und Drehbuchautor) 
+ Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Techn
+ ischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regie
+ rung von Katalonien in Deutschland\, dem Institut Ramon Llull und der Rosa
+ -Luxemburg-Stiftung Sachsen. Núria Quevedo (1938–2025) wurde in Barcelo
+ na geboren und kam 1952 mit ihrer Familien nach Ost-Berlin ins Exil. Sie s
+ tudierte Graphik an der Hochschule für Bildende und Angewandte Kunst in B
+ erlin- Weißensee und avancierte zu einer der bedeutendsten Künstlerinnen
+  der DDR. Die Erfahrung des Exils prägte ihre Kunst. In ihren Werken setz
+ te sie sich mit Entwurzelung\, Identität und Fremdheit auseinander. Diese
+ r Thematik besonderen Ausdruck v\n\nQuelle: https://sachsen.rosalux.de/ver
+ anstaltung/es_detail/3EHCT/in-erinnerung-an-n%C3%BAria-quevedo?cHash=f5ac6
+ d4ca0181ecac4a98a98a6b741e1
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/3EHCT/in-erinnerung-
+ an-n%C3%BAria-quevedo?cHash=f5ac6d4ca0181ecac4a98a98a6b741e1
+END:VEVENT
+BEGIN:VEVENT
+UID:424b0b88325c78f7dcbf5456@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261203T081500Z
+DTEND:20261203T160000Z
+SUMMARY:[Chemnitz] Exil\, Verfolgung und transnationale Erinnerung: Spanien
+  und Deutschland
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Maroš Timko (Historiker\, FU Berlin)\, Axel Kreienbrink (H
+ istoriker und Politikwissenscahftler\, Nürnberg)\, Marius Hellwig (Mahn- 
+ und Gedenkstätte Ravensbrück) und Stefan Alfons Loibl (Politikwissenscha
+ ftler\, Berlin) Eine Veranstaltung der Professur Kultureller und Sozialer 
+ Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vert
+ retung der Regierung von Katalonien in Deutschland\, dem Institut Ramon Ll
+ ull und der Rosa-Luxemburg-Stiftung Sachsen.\n\nQuelle: https://sachsen.ro
+ salux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-
+ erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6d744ff36b32d91c7c31e
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgun
+ g-und-transnationale-erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6
+ d744ff36b32d91c7c31e
+END:VEVENT
+BEGIN:VEVENT
+UID:db9aa3c363680df8993789f3@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261203T160000Z
+DTEND:20261203T174500Z
+SUMMARY:[Chemnitz] Gespräch mit Aroa Moreno Durán
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Aroa Moreno Durán (Journalistin und Schriftstellerin)\, Me
+ rcè Ardiaca Jové (Referentin für institutionelle Beziehungen bei der Ve
+ rtretung der Regierung von Katalonien in Deutschland)\, Jette Kahl und Kat
+ harina Weigand (Studentinnen TU Chemnitz) Eine Veranstaltung der Professur
+  Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Z
+ usammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschla
+ nd\, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen.\n\n
+ Quelle: https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech
+ -mit-aroa-moreno-dur%C3%A1n?cHash=33ce9000d538e815ceea890a360d51c2
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech-mit-
+ aroa-moreno-dur%C3%A1n?cHash=33ce9000d538e815ceea890a360d51c2
+END:VEVENT
+BEGIN:VEVENT
 UID:8eaee02687d909ccc4712bf5@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20261203T170000Z
 DTEND:20261203T200000Z
 SUMMARY:[Online] Kommu­nal­recht kompakt: Recht­liche Instru­mente für
@@ -23,17 +113,92 @@ DESCRIPTION:Du möchtest dein kommu­nal­po­li­ti­sches Mandat aktiv wa
  als Gemeinde oder Stadträt*in zur Verfügung stehen und wie du sie im All
  tag nutzen kannst. Du kennst konkrete Möglich­keiten\, Infor­ma­tionen
   zu erhalten\, auf Fehler im Verfahren hinzu­weisen und Rechte gegenüber
-  der Verwaltung einzu­fordern. Du entwickelst anhand pr\n\nQuelle: https:
- //daks-sachsen.de/event/rechtliche-instrumente/
+  der Verwaltung einzufordern. Du entwickelst anhand pra\n\nQuelle: https:/
+ /daks-sachsen.de/event/rechtliche-instrumente/
 STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/rechtliche-instrumente/
 END:VEVENT
 BEGIN:VEVENT
+UID:4c4ccdedce277b7790347815@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261204T150000Z
+DTEND:20261204T170000Z
+SUMMARY:[Plauen] Gegenargument. Ein Argumentations- und Haltungstraining
+LOCATION:Plauen\, Ort wird nach Anmeldung bekannt gegeben 08523 Plauen
+DESCRIPTION:Mit Bienz Hammer und Melani Klarić Eine Veranstaltung der Frak
+ tion Die Linke/Grüne im Kreistag Vogtland und der Rosa-Luxemburg-Stiftung
+  Sachsen „Habe ich das grade richtig verstanden?“ Rechte und diskrimin
+ ierende Äußerungen begegnen uns in alltäglichen Situationen – sei es 
+ durch Bekannte\, Familie\, Kolleg*innen\, im öffentlichen\, privaten oder
+  digitalen Raum. Wir alle kennen diese Situationen in denen uns unklar ist
+ \, wie wir uns am besten verhalten sollen: „Macht es Sinn\, jetzt zu dis
+ kutieren – oder habe ich noch andere Handlungsoptionen?“. „War das g
+ erade diskriminierend?“ und „Soll ich etwas sagen?“. Überall in der
+  Gesellschaft sind wir mit Herausforderungen im Umgang mit rechten und dis
+ kriminierenden Positionen konfrontiert – und manchmal\n\nQuelle: https:/
+ /sachsen.rosalux.de/veranstaltung/es_detail/O9MH1/gegenargument-ein-argume
+ ntations--und-haltungstraining?cHash=242de82f4e760bd6fe0fc0a8a9275c02
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/O9MH1/gegenargument-
+ ein-argumentations--und-haltungstraining?cHash=242de82f4e760bd6fe0fc0a8a92
+ 75c02
+END:VEVENT
+BEGIN:VEVENT
+UID:76d8b1104529385cce450fd8@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261212T090000Z
+DTEND:20261212T140000Z
+SUMMARY:[Zwickau] Workshop : Empowerment gegen Rassismus für Frauen mit Mi
+ grationsgeschichte
+LOCATION:Projekt 46 Hauptstraße 46 08056 Zwickau
+DESCRIPTION:Mit Gül Eylem Kaplan Der Workshop richtet sich an Frauen mit M
+ igrations- und Fluchterfahrungen sowie an Frauen\, die von Rassismus betro
+ ffen sind. Im Mittelpunkt steht die Stärkung des Selbstbewusstseins\, die
+  Auseinandersetzung mit eigenen Erfahrungen\, das Erkennen eigener Ressour
+ cen und die Entwicklung von Strategien im Umgang mit Rassismus. Der Worksh
+ op ist ressourcenorientiert\, diskriminierungskritisch und solidarisch. An
+ meldung: Der Workshop ist leider bereits ausgebucht. *Diese Maßnahme wird
+  mitfinanziert durch Steuermittel auf der Grundlage des vom Sächsischen L
+ andtag beschlossenen Haushaltes. Sie findet in Kooperation mit der Rosa-Lu
+ xemburg-Stiftung. Gesellschaftsanalyse und politische Bildung e.V. statt. 
+ Standort\n\nQuelle: https://sachsen.rosalux.de/veranstaltung/es_detail/9RP
+ UI/empowerment-gegen-rassismus-fuer-frauen-mit-migrationsgeschichte?cHash=
+ 3bb4276dd89beaf3684f798bf54e2579
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/9RPUI/empowerment-ge
+ gen-rassismus-fuer-frauen-mit-migrationsgeschichte?cHash=3bb4276dd89beaf36
+ 84f798bf54e2579
+END:VEVENT
+BEGIN:VEVENT
+UID:5e3125e849c4edc63274f294@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:[Chemnitz] Mit Vergesellschaftung raus aus der Vielfachkrise?
+LOCATION:Subbotnik Vettersstraße 34a 09126 Chemnitz
+DESCRIPTION:Mit Sabine Nuss (Politikwissenschaftlerin)\, Moderation: André
+  Dobrig (Diplom-Sozialpädagoge\, Stadtrat Die Linke Chemnitz) Ökonomisch
+ e Krisen und der Abbau öffentlicher Leistungen führen zu sozialer Unsich
+ erheit. Das prägt den Alltag vieler Menschen. Zugleich erstarkt die polit
+ ische Rechte. Doch wie hängt beides zusammen? Welche Möglichkeiten und G
+ renzen hat staatliche Sozialpolitik angesichts verschärfter Standortkonku
+ rrenz im globalen Kapitalismus? Und inwiefern ist der Kampf für die Verge
+ sellschaftung von Produktionsmitteln\, Grund und Boden sowie Naturschätze
+ n eine notwendige Ergänzung sozialpolitischer Kämpfe und zugleich ein m
+ öglicher Einstieg in einen grundlegenden Wandel hin zu einer sozialökolo
+ gischen Gesellschaftsform? Diese Maßnahm\n\nQuelle: https://sachsen.rosal
+ ux.de/veranstaltung/es_detail/QWCM3/mit-vergesellschaftung-raus-aus-der-vi
+ elfachkrise?cHash=549538b045630cee536d6f02f0acace7
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/QWCM3/mit-vergesells
+ chaftung-raus-aus-der-vielfachkrise?cHash=549538b045630cee536d6f02f0acace7
+END:VEVENT
+BEGIN:VEVENT
 UID:6991bd6dd4dbe5a77ca6ee84@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
-SUMMARY:[Leipzig] Charmanter Umgang mit Wider­stand
+SUMMARY:[Leipzig] Charmanter Umgang mit Widerstand
 LOCATION:Grünes Quartier Heinrichstr. 9\, 04317 Leipzig
 DESCRIPTION:Du erlebst in deiner kommu­nal­po­li­ti­schen oder ehren­
  amt­lichen Arbeit immer öfter raue Töne\, Ablehnung oder offene Feind­
@@ -52,7 +217,7 @@ URL:https://daks-sachsen.de/event/umgang-mit-widerstand_le/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d62e0a9da195636f88ae107@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Res
@@ -75,7 +240,7 @@ URL:https://daks-sachsen.de/event/ressourcen-und-resilienz/
 END:VEVENT
 BEGIN:VEVENT
 UID:d00f4e5b2aa6c3c2ebfb686c@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270129T170000Z
 DTEND:20270129T200000Z
 SUMMARY:[Online] Rhetorik auf den Punkt gebracht: Frei sprechen
@@ -83,25 +248,25 @@ LOCATION:online
 DESCRIPTION:Du musst oft spontan frei sprechen – sei es im Ausschuss oder
   bei einer Bürger­ver­sammlung – und willst dabei souverän und über
  zeugend wirken? In diesem Seminar lernst du\, wie du auch ohne Vorbe­reit
- ung klar und struk­tu­riert deine Meinung präsen­tierst. Das nimmst du
-  mit Am Ende kannst du Stegreif­reden mit mehr Struktur und Wirkung halte
- n – und das sogar spontan und ohne Vorbe­reitung. Du trittst sicher und
-  authen­tisch auf\, ganz gleich\, in welcher Rede-Situation du dich befin
- dest. Wir freuen uns sehr\, dass wir unsere Veran­stal­tungen kostenfrei
-  anbieten können\, um sie für alle zugänglich zu machen. Damit das auch
-  in Zukunft möglich bleibt\, sind wir auf Spenden angewiesen. Jeder Beitr
- ag hilft uns direkt dabei\, Formate wie dieses zu rea\n\nQuelle: https://d
- aks-sachsen.de/event/frei-reden/
+ ung klar und struk­tu­riert deine Meinung präsentierst. Das nimmst du m
+ it Am Ende kannst du Stegreif­reden mit mehr Struktur und Wirkung halten 
+ – und das sogar spontan und ohne Vorbe­reitung. Du trittst sicher und a
+ uthen­tisch auf\, ganz gleich\, in welcher Rede-Situation du dich befinde
+ st. Wir freuen uns sehr\, dass wir unsere Veran­stal­tungen kostenfrei a
+ nbieten können\, um sie für alle zugänglich zu machen. Damit das auch i
+ n Zukunft möglich bleibt\, sind wir auf Spenden angewiesen. Jeder Beitrag
+  hilft uns direkt dabei\, Formate wie dieses zu real\n\nQuelle: https://da
+ ks-sachsen.de/event/frei-reden/
 STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/frei-reden/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f5554d56d5eb77e3702802@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Mot
- ivation und Handlungs­spiel­räume
+ ivation und Handlungsspielräume
 LOCATION:Plauen
 DESCRIPTION:Was motiviert dich\, dich kommu­nal­po­li­tisch einzu­brin
  gen und Verant­wortung zu übernehmen? Und was hilft dir\, auch dann enga
@@ -120,7 +285,7 @@ URL:https://daks-sachsen.de/event/motivation-und-handlungsspielraeume/
 END:VEVENT
 BEGIN:VEVENT
 UID:0441adb489a66ae4b382422c@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270313T150000Z
 DTEND:20270313T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Rol
@@ -132,23 +297,23 @@ DESCRIPTION:In Fraktionen\, Ausschüssen und kommu­nal­po­li­ti­schen
  auch zu Spannungen und Missver­ständ­nissen führen. In diesem Workshop
   reflek­tierst du deine eigene Rolle in kommu­nal­po­li­ti­schen Gru
  ppen und lernst\, Gruppen­dy­na­miken besser zu verstehen und die Zusam
- ­men­arbeit aktiv mitzu­ge­stalten. Du kannst Gruppen­dy­na­miken u
- nd unter­schied­liche Rollen in kommu­nal­po­li­ti­schen Gremien be
- sser einschätzen. Du erkennst\, wie unaus­ge­spro­chene Erwar­tungen\
- , Kommu­ni­ka­ti­ons­muster und infor­melle Struk­turen die Zusam­
- men­arbeit beein­flussen und welche Möglich­keiten du als kommunale Ma
- ndats­trä­g\n\nQuelle: https://daks-sachsen.de/event/rollen-und-dynamik
- en/
+ ­men­arbeit aktiv mitzugestalten. Du kannst Gruppen­dy­na­miken und u
+ nter­schied­liche Rollen in kommu­nal­po­li­ti­schen Gremien besser
+  einschätzen. Du erkennst\, wie unaus­ge­spro­chene Erwar­tungen\, Ko
+ mmu­ni­ka­ti­ons­muster und infor­melle Struk­turen die Zusam­men
+ ­arbeit beein­flussen und welche Möglich­keiten du als kommunale Manda
+ ts­trä­ger\n\nQuelle: https://daks-sachsen.de/event/rollen-und-dynamike
+ n/
 STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/rollen-und-dynamiken/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c688d1baf374c56404d733@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270318T170000Z
 DTEND:20270318T200000Z
 SUMMARY:[Online] Mit den richtigen Worten überzeugen: Framing in der Kommu
- ­nal­po­litik
+ nalpolitik
 LOCATION:online
 DESCRIPTION:Ob Verkehrs­wende\, Klima­schutz oder die Zukunft des eigenen
   Ortes: Kommu­nal­po­li­tische Anliegen zu haben ist das eine. Andere 
@@ -156,18 +321,18 @@ DESCRIPTION:Ob Verkehrs­wende\, Klima­schutz oder die Zukunft des eigenen
  nnst du beein­flussen\, welche Bilder und Vorstel­lungen Menschen mit ei
  nem Thema verbinden. Im Workshop lernst du\, politische Deutungs­rahmen z
  u erkennen und eigene Botschaften als Mandatsträger*in und kommu­nal­po
- ­li­tisch Engagierte*r verständlich und wirkungsvoll zu formu­lieren. 
- Das nimmst du mit Du kannst kommu­nal­po­li­tische Sprach­bilder bewu
- sster wahrnehmen und einschätzen\, wie bestimmte Begriffe die öffent­li
- che Diskussion beein­flussen. Du lernst\, eigene Themen aus unter­schied
- ­lichen Blick­winkeln zu betrachten und passende Worte\n\nQuelle: https:
+ ­li­tisch Engagierte*r verständlich und wirkungsvoll zu formulieren. Da
+ s nimmst du mit Du kannst kommu­nal­po­li­tische Sprach­bilder bewuss
+ ter wahrnehmen und einschätzen\, wie bestimmte Begriffe die öffent­lich
+ e Diskussion beein­flussen. Du lernst\, eigene Themen aus unter­schied­
+ lichen Blick­winkeln zu betrachten und passende Worte z\n\nQuelle: https:
  //daks-sachsen.de/event/framing/
 STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/framing/
 END:VEVENT
 BEGIN:VEVENT
 UID:aefbf879d593e6912a8fd041@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270413T150000Z
 DTEND:20270413T173000Z
 SUMMARY:[Online] Mein Mandat und ich: Themen setzen\, Anträge entwickeln\,
@@ -190,7 +355,7 @@ URL:https://daks-sachsen.de/event/themen-setzen/
 END:VEVENT
 BEGIN:VEVENT
 UID:a6f803556cc8d83280dda9fd@politik-gesellschaft-sachsen
-DTSTAMP:20261130T170022Z
+DTSTAMP:20261201T235703Z
 DTSTART:20270414T160000Z
 DTEND:20270414T190000Z
 SUMMARY:[Online] KI in der Kommu­nal­po­litik: Künst­liche Intel­lige

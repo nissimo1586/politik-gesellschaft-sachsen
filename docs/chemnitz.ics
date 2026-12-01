@@ -5,4 +5,118 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Politik & Gesellschaft – Chemnitz
 X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:7dbf53dc8841d2a2740dcb40@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261202T150000Z
+DTEND:20261202T164500Z
+SUMMARY:[Chemnitz] Irena Valls: Was einmal wichtiger war als wir
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Irena Valls (Autorin) Eine Veranstaltung der Professur Kult
+ ureller und Sozialer Wandel der Technischen Universität Chemnitz in Zusam
+ menarbeit mit der Vertretung der Regierung von Katalonien in Deutschland\,
+  dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen. Mit ihr
+ em 2026 veröffentlichten Roman Was einmal wichtiger war als wir erzählt 
+ Irena Valls eine mitreißende Familiengeschichte vor dem Panorama des 20. 
+ Jahrhunderts. Im Zentrum stehen Pablo und Milena – zwei Menschen\, deren
+  Lebenswege von politischen Überzeugungen\, Hoffnung und Enttäuschung ge
+ zeichnet sind. Pablo wird 1917 in einer armen Familie in Spanien geboren\,
+  sein Vater ist Sozialdemokrat und Tagelöhner\, seine Mutter gläubig. Fr
+ üh schließt er sich der kommunistisc\n\nQuelle: https://sachsen.rosalux.
+ de/veranstaltung/es_detail/SNV5Q/irena-valls-was-einmal-wichtiger-war-als-
+ wir?cHash=52619de79b71d4469434e8253048c602
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/SNV5Q/irena-valls-wa
+ s-einmal-wichtiger-war-als-wir?cHash=52619de79b71d4469434e8253048c602
+END:VEVENT
+BEGIN:VEVENT
+UID:bbbd08aa5134fe805c96d2fe@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261202T170000Z
+DTEND:20261202T190000Z
+SUMMARY:[Chemnitz] In Erinnerung an Núria Quevedo
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Karlheinz Mund (Dokumentarfilmregisseur und Drehbuchautor) 
+ Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Techn
+ ischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regie
+ rung von Katalonien in Deutschland\, dem Institut Ramon Llull und der Rosa
+ -Luxemburg-Stiftung Sachsen. Núria Quevedo (1938–2025) wurde in Barcelo
+ na geboren und kam 1952 mit ihrer Familien nach Ost-Berlin ins Exil. Sie s
+ tudierte Graphik an der Hochschule für Bildende und Angewandte Kunst in B
+ erlin- Weißensee und avancierte zu einer der bedeutendsten Künstlerinnen
+  der DDR. Die Erfahrung des Exils prägte ihre Kunst. In ihren Werken setz
+ te sie sich mit Entwurzelung\, Identität und Fremdheit auseinander. Diese
+ r Thematik besonderen Ausdruck v\n\nQuelle: https://sachsen.rosalux.de/ver
+ anstaltung/es_detail/3EHCT/in-erinnerung-an-n%C3%BAria-quevedo?cHash=f5ac6
+ d4ca0181ecac4a98a98a6b741e1
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/3EHCT/in-erinnerung-
+ an-n%C3%BAria-quevedo?cHash=f5ac6d4ca0181ecac4a98a98a6b741e1
+END:VEVENT
+BEGIN:VEVENT
+UID:424b0b88325c78f7dcbf5456@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261203T081500Z
+DTEND:20261203T160000Z
+SUMMARY:[Chemnitz] Exil\, Verfolgung und transnationale Erinnerung: Spanien
+  und Deutschland
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Maroš Timko (Historiker\, FU Berlin)\, Axel Kreienbrink (H
+ istoriker und Politikwissenscahftler\, Nürnberg)\, Marius Hellwig (Mahn- 
+ und Gedenkstätte Ravensbrück) und Stefan Alfons Loibl (Politikwissenscha
+ ftler\, Berlin) Eine Veranstaltung der Professur Kultureller und Sozialer 
+ Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vert
+ retung der Regierung von Katalonien in Deutschland\, dem Institut Ramon Ll
+ ull und der Rosa-Luxemburg-Stiftung Sachsen.\n\nQuelle: https://sachsen.ro
+ salux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-
+ erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6d744ff36b32d91c7c31e
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgun
+ g-und-transnationale-erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6
+ d744ff36b32d91c7c31e
+END:VEVENT
+BEGIN:VEVENT
+UID:db9aa3c363680df8993789f3@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261203T160000Z
+DTEND:20261203T174500Z
+SUMMARY:[Chemnitz] Gespräch mit Aroa Moreno Durán
+LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
+DESCRIPTION:Mit Aroa Moreno Durán (Journalistin und Schriftstellerin)\, Me
+ rcè Ardiaca Jové (Referentin für institutionelle Beziehungen bei der Ve
+ rtretung der Regierung von Katalonien in Deutschland)\, Jette Kahl und Kat
+ harina Weigand (Studentinnen TU Chemnitz) Eine Veranstaltung der Professur
+  Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Z
+ usammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschla
+ nd\, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen.\n\n
+ Quelle: https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech
+ -mit-aroa-moreno-dur%C3%A1n?cHash=33ce9000d538e815ceea890a360d51c2
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech-mit-
+ aroa-moreno-dur%C3%A1n?cHash=33ce9000d538e815ceea890a360d51c2
+END:VEVENT
+BEGIN:VEVENT
+UID:5e3125e849c4edc63274f294@politik-gesellschaft-sachsen
+DTSTAMP:20261201T235703Z
+DTSTART:20261215T170000Z
+DTEND:20261215T190000Z
+SUMMARY:[Chemnitz] Mit Vergesellschaftung raus aus der Vielfachkrise?
+LOCATION:Subbotnik Vettersstraße 34a 09126 Chemnitz
+DESCRIPTION:Mit Sabine Nuss (Politikwissenschaftlerin)\, Moderation: André
+  Dobrig (Diplom-Sozialpädagoge\, Stadtrat Die Linke Chemnitz) Ökonomisch
+ e Krisen und der Abbau öffentlicher Leistungen führen zu sozialer Unsich
+ erheit. Das prägt den Alltag vieler Menschen. Zugleich erstarkt die polit
+ ische Rechte. Doch wie hängt beides zusammen? Welche Möglichkeiten und G
+ renzen hat staatliche Sozialpolitik angesichts verschärfter Standortkonku
+ rrenz im globalen Kapitalismus? Und inwiefern ist der Kampf für die Verge
+ sellschaftung von Produktionsmitteln\, Grund und Boden sowie Naturschätze
+ n eine notwendige Ergänzung sozialpolitischer Kämpfe und zugleich ein m
+ öglicher Einstieg in einen grundlegenden Wandel hin zu einer sozialökolo
+ gischen Gesellschaftsform? Diese Maßnahm\n\nQuelle: https://sachsen.rosal
+ ux.de/veranstaltung/es_detail/QWCM3/mit-vergesellschaftung-raus-aus-der-vi
+ elfachkrise?cHash=549538b045630cee536d6f02f0acace7
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/QWCM3/mit-vergesells
+ chaftung-raus-aus-der-vielfachkrise?cHash=549538b045630cee536d6f02f0acace7
+END:VEVENT
 END:VCALENDAR
