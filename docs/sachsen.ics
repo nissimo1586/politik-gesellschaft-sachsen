@@ -6,56 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Politik & Gesellschaft – Sachsen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:7dbf53dc8841d2a2740dcb40@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
-DTSTART:20261202T150000Z
-DTEND:20261202T164500Z
-SUMMARY:[Chemnitz] Irena Valls: Was einmal wichtiger war als wir
-LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
-DESCRIPTION:Mit Irena Valls (Autorin) Eine Veranstaltung der Professur Kult
- ureller und Sozialer Wandel der Technischen Universität Chemnitz in Zusam
- menarbeit mit der Vertretung der Regierung von Katalonien in Deutschland\,
-  dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen. Mit ihr
- em 2026 veröffentlichten Roman Was einmal wichtiger war als wir erzählt 
- Irena Valls eine mitreißende Familiengeschichte vor dem Panorama des 20. 
- Jahrhunderts. Im Zentrum stehen Pablo und Milena – zwei Menschen\, deren
-  Lebenswege von politischen Überzeugungen\, Hoffnung und Enttäuschung ge
- zeichnet sind. Pablo wird 1917 in einer armen Familie in Spanien geboren\,
-  sein Vater ist Sozialdemokrat und Tagelöhner\, seine Mutter gläubig. Fr
- üh schließt er sich der kommunistisc\n\nQuelle: https://sachsen.rosalux.
- de/veranstaltung/es_detail/SNV5Q/irena-valls-was-einmal-wichtiger-war-als-
- wir?cHash=52619de79b71d4469434e8253048c602
-STATUS:CONFIRMED
-URL:https://sachsen.rosalux.de/veranstaltung/es_detail/SNV5Q/irena-valls-wa
- s-einmal-wichtiger-war-als-wir?cHash=52619de79b71d4469434e8253048c602
-END:VEVENT
-BEGIN:VEVENT
-UID:bbbd08aa5134fe805c96d2fe@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
-DTSTART:20261202T170000Z
-DTEND:20261202T190000Z
-SUMMARY:[Chemnitz] In Erinnerung an Núria Quevedo
-LOCATION:TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz
-DESCRIPTION:Mit Karlheinz Mund (Dokumentarfilmregisseur und Drehbuchautor) 
- Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Techn
- ischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regie
- rung von Katalonien in Deutschland\, dem Institut Ramon Llull und der Rosa
- -Luxemburg-Stiftung Sachsen. Núria Quevedo (1938–2025) wurde in Barcelo
- na geboren und kam 1952 mit ihrer Familien nach Ost-Berlin ins Exil. Sie s
- tudierte Graphik an der Hochschule für Bildende und Angewandte Kunst in B
- erlin- Weißensee und avancierte zu einer der bedeutendsten Künstlerinnen
-  der DDR. Die Erfahrung des Exils prägte ihre Kunst. In ihren Werken setz
- te sie sich mit Entwurzelung\, Identität und Fremdheit auseinander. Diese
- r Thematik besonderen Ausdruck v\n\nQuelle: https://sachsen.rosalux.de/ver
- anstaltung/es_detail/3EHCT/in-erinnerung-an-n%C3%BAria-quevedo?cHash=f5ac6
- d4ca0181ecac4a98a98a6b741e1
-STATUS:CONFIRMED
-URL:https://sachsen.rosalux.de/veranstaltung/es_detail/3EHCT/in-erinnerung-
- an-n%C3%BAria-quevedo?cHash=f5ac6d4ca0181ecac4a98a98a6b741e1
-END:VEVENT
-BEGIN:VEVENT
 UID:424b0b88325c78f7dcbf5456@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261203T081500Z
 DTEND:20261203T160000Z
 SUMMARY:[Chemnitz] Exil\, Verfolgung und transnationale Erinnerung: Spanien
@@ -69,15 +21,15 @@ DESCRIPTION:Mit Maroš Timko (Historiker\, FU Berlin)\, Axel Kreienbrink (H
  retung der Regierung von Katalonien in Deutschland\, dem Institut Ramon Ll
  ull und der Rosa-Luxemburg-Stiftung Sachsen.\n\nQuelle: https://sachsen.ro
  salux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-
- erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6d744ff36b32d91c7c31e
+ erinnerung-spanien-und-deutschland?cHash=da2a6a0fc6a544c64ffee1eff7b6bff9
 STATUS:CONFIRMED
 URL:https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgun
- g-und-transnationale-erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6
- d744ff36b32d91c7c31e
+ g-und-transnationale-erinnerung-spanien-und-deutschland?cHash=da2a6a0fc6a5
+ 44c64ffee1eff7b6bff9
 END:VEVENT
 BEGIN:VEVENT
 UID:db9aa3c363680df8993789f3@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261203T160000Z
 DTEND:20261203T174500Z
 SUMMARY:[Chemnitz] Gespräch mit Aroa Moreno Durán
@@ -97,7 +49,7 @@ URL:https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech-mit-
 END:VEVENT
 BEGIN:VEVENT
 UID:8eaee02687d909ccc4712bf5@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261203T170000Z
 DTEND:20261203T200000Z
 SUMMARY:[Online] Kommu­nal­recht kompakt: Recht­liche Instru­mente für
@@ -120,7 +72,7 @@ URL:https://daks-sachsen.de/event/rechtliche-instrumente/
 END:VEVENT
 BEGIN:VEVENT
 UID:4c4ccdedce277b7790347815@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261204T150000Z
 DTEND:20261204T170000Z
 SUMMARY:[Plauen] Gegenargument. Ein Argumentations- und Haltungstraining
@@ -145,7 +97,7 @@ URL:https://sachsen.rosalux.de/veranstaltung/es_detail/O9MH1/gegenargument-
 END:VEVENT
 BEGIN:VEVENT
 UID:76d8b1104529385cce450fd8@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261212T090000Z
 DTEND:20261212T140000Z
 SUMMARY:[Zwickau] Workshop : Empowerment gegen Rassismus für Frauen mit Mi
@@ -171,7 +123,7 @@ URL:https://sachsen.rosalux.de/veranstaltung/es_detail/9RPUI/empowerment-ge
 END:VEVENT
 BEGIN:VEVENT
 UID:5e3125e849c4edc63274f294@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20261215T170000Z
 DTEND:20261215T190000Z
 SUMMARY:[Chemnitz] Mit Vergesellschaftung raus aus der Vielfachkrise?
@@ -195,7 +147,7 @@ URL:https://sachsen.rosalux.de/veranstaltung/es_detail/QWCM3/mit-vergesells
 END:VEVENT
 BEGIN:VEVENT
 UID:6991bd6dd4dbe5a77ca6ee84@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:[Leipzig] Charmanter Umgang mit Widerstand
@@ -217,7 +169,7 @@ URL:https://daks-sachsen.de/event/umgang-mit-widerstand_le/
 END:VEVENT
 BEGIN:VEVENT
 UID:4d62e0a9da195636f88ae107@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Res
@@ -240,7 +192,7 @@ URL:https://daks-sachsen.de/event/ressourcen-und-resilienz/
 END:VEVENT
 BEGIN:VEVENT
 UID:d00f4e5b2aa6c3c2ebfb686c@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270129T170000Z
 DTEND:20270129T200000Z
 SUMMARY:[Online] Rhetorik auf den Punkt gebracht: Frei sprechen
@@ -262,7 +214,7 @@ URL:https://daks-sachsen.de/event/frei-reden/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f5554d56d5eb77e3702802@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Mot
@@ -285,7 +237,7 @@ URL:https://daks-sachsen.de/event/motivation-und-handlungsspielraeume/
 END:VEVENT
 BEGIN:VEVENT
 UID:0441adb489a66ae4b382422c@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270313T150000Z
 DTEND:20270313T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Rol
@@ -309,7 +261,7 @@ URL:https://daks-sachsen.de/event/rollen-und-dynamiken/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c688d1baf374c56404d733@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270318T170000Z
 DTEND:20270318T200000Z
 SUMMARY:[Online] Mit den richtigen Worten überzeugen: Framing in der Kommu
@@ -332,7 +284,7 @@ URL:https://daks-sachsen.de/event/framing/
 END:VEVENT
 BEGIN:VEVENT
 UID:aefbf879d593e6912a8fd041@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270413T150000Z
 DTEND:20270413T173000Z
 SUMMARY:[Online] Mein Mandat und ich: Themen setzen\, Anträge entwickeln\,
@@ -355,7 +307,7 @@ URL:https://daks-sachsen.de/event/themen-setzen/
 END:VEVENT
 BEGIN:VEVENT
 UID:a6f803556cc8d83280dda9fd@politik-gesellschaft-sachsen
-DTSTAMP:20261201T235703Z
+DTSTAMP:20261203T050833Z
 DTSTART:20270414T160000Z
 DTEND:20270414T190000Z
 SUMMARY:[Online] KI in der Kommu­nal­po­litik: Künst­liche Intel­lige

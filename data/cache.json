@@ -105,35 +105,13 @@
   "rosalux": [
     {
       "source_id": "rosalux",
-      "title": "Irena Valls: Was einmal wichtiger war als wir",
-      "start": "2026-12-02T16:00:00+01:00",
-      "end": "2026-12-02T17:45:00+01:00",
-      "location": "TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz",
-      "city": "Chemnitz",
-      "description": "Mit Irena Valls (Autorin) Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Technischen Universität Chemnitz in Zusammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschland, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen. Mit ihrem 2026 veröffentlichten Roman Was einmal wichtiger war als wir erzählt Irena Valls eine mitreißende Familiengeschichte vor dem Panorama des 20. Jahrhunderts. Im Zentrum stehen Pablo und Milena – zwei Menschen, deren Lebenswege von politischen Überzeugungen, Hoffnung und Enttäuschung gezeichnet sind. Pablo wird 1917 in einer armen Familie in Spanien geboren, sein Vater ist Sozialdemokrat und Tagelöhner, seine Mutter gläubig. Früh schließt er sich der kommunistisc",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/SNV5Q/irena-valls-was-einmal-wichtiger-war-als-wir?cHash=52619de79b71d4469434e8253048c602",
-      "status": "CONFIRMED"
-    },
-    {
-      "source_id": "rosalux",
-      "title": "In Erinnerung an Núria Quevedo",
-      "start": "2026-12-02T18:00:00+01:00",
-      "end": "2026-12-02T20:00:00+01:00",
-      "location": "TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz",
-      "city": "Chemnitz",
-      "description": "Mit Karlheinz Mund (Dokumentarfilmregisseur und Drehbuchautor) Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschland, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen. Núria Quevedo (1938–2025) wurde in Barcelona geboren und kam 1952 mit ihrer Familien nach Ost-Berlin ins Exil. Sie studierte Graphik an der Hochschule für Bildende und Angewandte Kunst in Berlin- Weißensee und avancierte zu einer der bedeutendsten Künstlerinnen der DDR. Die Erfahrung des Exils prägte ihre Kunst. In ihren Werken setzte sie sich mit Entwurzelung, Identität und Fremdheit auseinander. Dieser Thematik besonderen Ausdruck v",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/3EHCT/in-erinnerung-an-n%C3%BAria-quevedo?cHash=f5ac6d4ca0181ecac4a98a98a6b741e1",
-      "status": "CONFIRMED"
-    },
-    {
-      "source_id": "rosalux",
       "title": "Exil, Verfolgung und transnationale Erinnerung: Spanien und Deutschland",
       "start": "2026-12-03T09:15:00+01:00",
       "end": "2026-12-03T17:00:00+01:00",
       "location": "TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz",
       "city": "Chemnitz",
       "description": "Mit Maroš Timko (Historiker, FU Berlin), Axel Kreienbrink (Historiker und Politikwissenscahftler, Nürnberg), Marius Hellwig (Mahn- und Gedenkstätte Ravensbrück) und Stefan Alfons Loibl (Politikwissenschaftler, Berlin) Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschland, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen.",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-erinnerung-spanien-und-deutschland?cHash=5f286ebf3fc6d744ff36b32d91c7c31e",
+      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-erinnerung-spanien-und-deutschland?cHash=da2a6a0fc6a544c64ffee1eff7b6bff9",
       "status": "CONFIRMED"
     },
     {
