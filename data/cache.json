@@ -3,17 +3,6 @@
   "daks": [
     {
       "source_id": "daks",
-      "title": "Kommu­nal­recht kompakt: Recht­liche Instru­mente für Kommunalpolitiker*innen – ein Überblick",
-      "start": "2026-12-03T18:00:00+01:00",
-      "end": "2026-12-03T21:00:00+01:00",
-      "location": "online",
-      "city": "Online",
-      "description": "Du möchtest dein kommu­nal­po­li­ti­sches Mandat aktiv wahrnehmen und weißt nicht immer, welche Rechte dir dafür zur Verfügung stehen? In diesem Workshop lernst du, wie du Infor­ma­tionen erhältst, deine Rechte nach der SächsGemO einfor­derst und die vorhan­denen Instru­mente gezielt nutzt. Anhand konkreter Beispiele entwickelst du Strategien, mit denen du dein Mandat im kommu­nalen Alltag wirksam ausüben kannst. Du kannst nach dem Workshop besser einschätzen, welche Rechte dir als Gemeinde oder Stadträt*in zur Verfügung stehen und wie du sie im Alltag nutzen kannst. Du kennst konkrete Möglich­keiten, Infor­ma­tionen zu erhalten, auf Fehler im Verfahren hinzu­weisen und Rechte gegenüber der Verwaltung einzufordern. Du entwickelst anhand pra",
-      "url": "https://daks-sachsen.de/event/rechtliche-instrumente/",
-      "status": "CONFIRMED"
-    },
-    {
-      "source_id": "daks",
       "title": "Charmanter Umgang mit Widerstand",
       "start": "2027-01-11T17:00:00+01:00",
       "end": "2027-01-11T20:00:00+01:00",
@@ -99,32 +88,32 @@
       "description": "Künst­liche Intel­ligenz verändert auch die Kommu­nal­po­litik. Sie beein­flusst, wie wir arbeiten, entscheiden und kommu­ni­zieren. Ob beim Verein­fachen komplexer Inhalte oder als kreative Unter­stützung im Ehrenamt: KI bietet kommu­nalen Mandatsträger*innen und ehren­amtlich Engagierten viele Möglich­keiten. Dieses kompakte Online-Seminar gibt dir einen verständ­lichen Einstieg in das Thema und zeigt, wie du KI sinnvoll für deinen politi­schen Alltag nutzen kannst. Das nimmst du mit… Nach dem Seminar weißt du, wie Künst­liche Intel­ligenz grund­sätzlich funktio­niert, wofür sie sich eignet und wo ihre Grenzen liegen. Du kannst gezielter mit KI-Werkzeugen arbeiten, klarere Prompts formu­lieren und typische Fehler besser erkennen. Du kanns",
       "url": "https://daks-sachsen.de/event/ki-kompetent-nutzen/",
       "status": "CONFIRMED"
+    },
+    {
+      "source_id": "daks",
+      "title": "Frauen gestalten Demokratie und Kommu­nal­po­litik: Haltung, Grenzen und nachhaltige Wirksamkeit",
+      "start": "2027-04-17T16:00:00+02:00",
+      "end": "2027-04-17T18:00:00+02:00",
+      "location": "Plauen",
+      "city": "Plauen",
+      "description": "Kommu­nal­po­li­ti­sches Engagement bedeutet, eigene Überzeu­gungen zu vertreten, Verant­wortung zu übernehmen und mit unter­schied­lichen Erwar­tungen umzugehen. Dabei ist es nicht immer leicht, die eigenen Werte und Bedürf­nisse im Blick zu behalten und persön­liche Grenzen zu setzen. In diesem Workshop reflek­tierst du deine Rolle als kommunale Mandats­trä­gerin und kommu­nal­po­li­tisch engagierte Frau, klärst deine Haltung und entwickelst Wege, wie du selbst­be­wusst und langfristig wirksam handeln kannst. Du gewinnst Klarheit darüber, welche Werte und Überzeu­gungen dein kommu­nal­po­li­ti­sches Engagement leiten und wie du diese im kommu­nal­po­li­ti­schen Alltag vertreten möchtest. Du kannst eigene Grenzen besser erkennen und lernst",
+      "url": "https://daks-sachsen.de/event/haltung-und-nachhaltige-wirksamkeit/",
+      "status": "CONFIRMED"
+    },
+    {
+      "source_id": "daks",
+      "title": "Rhetorik auf den Punkt gebracht: Erfolg­reich Fragen stellen",
+      "start": "2027-04-29T18:00:00+02:00",
+      "end": "2027-04-29T21:00:00+02:00",
+      "location": "online",
+      "city": "Online",
+      "description": "Gute Fragen bringen Gespräche in Bewegung. Sie eröffnen neue Perspek­tiven, fördern den Austausch und helfen dabei, auch kommu­nal­po­li­tische kontro­verse Diskus­sionen konstruktiv zu gestalten. Besonders in politi­schen Veran­stal­tungen, Betei­li­gungs­for­maten oder im ehren­amt­lichen Engagement auf kommu­naler Ebene kommt es darauf an, Menschen einzu­be­ziehen, unter­schied­liche Meinungen sichtbar zu machen und Diskus­sionen offen zu halten. Wer als Mandatsträger*in oder ehren­amtlich Engagierte*r bewusst fragt, kann Gespräche struk­tu­rieren, Betei­ligung stärken und auch in schwie­rigen Situa­tionen für einen respekt­vollen Austausch sorgen. In diesem praxis­ori­en­tierten Online-Seminar lernen die Teilneh­menden verschiedene Frag",
+      "url": "https://daks-sachsen.de/event/erfolgreich-fragen-stellen/",
+      "status": "CONFIRMED"
     }
   ],
   "weiterdenken": [],
   "rosalux": [
-    {
-      "source_id": "rosalux",
-      "title": "Exil, Verfolgung und transnationale Erinnerung: Spanien und Deutschland",
-      "start": "2026-12-03T09:15:00+01:00",
-      "end": "2026-12-03T17:00:00+01:00",
-      "location": "TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz",
-      "city": "Chemnitz",
-      "description": "Mit Maroš Timko (Historiker, FU Berlin), Axel Kreienbrink (Historiker und Politikwissenscahftler, Nürnberg), Marius Hellwig (Mahn- und Gedenkstätte Ravensbrück) und Stefan Alfons Loibl (Politikwissenschaftler, Berlin) Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschland, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen.",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/JNWZI/exil-verfolgung-und-transnationale-erinnerung-spanien-und-deutschland?cHash=da2a6a0fc6a544c64ffee1eff7b6bff9",
-      "status": "CONFIRMED"
-    },
-    {
-      "source_id": "rosalux",
-      "title": "Gespräch mit Aroa Moreno Durán",
-      "start": "2026-12-03T17:00:00+01:00",
-      "end": "2026-12-03T18:45:00+01:00",
-      "location": "TU Chemnitz C10.111 Reichenhainer Straße 90 09126 Chemnitz",
-      "city": "Chemnitz",
-      "description": "Mit Aroa Moreno Durán (Journalistin und Schriftstellerin), Mercè Ardiaca Jové (Referentin für institutionelle Beziehungen bei der Vertretung der Regierung von Katalonien in Deutschland), Jette Kahl und Katharina Weigand (Studentinnen TU Chemnitz) Eine Veranstaltung der Professur Kultureller und Sozialer Wandel der Technischen Universität Chemnitz n Zusammenarbeit mit der Vertretung der Regierung von Katalonien in Deutschland, dem Institut Ramon Llull und der Rosa-Luxemburg-Stiftung Sachsen.",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/D8DBS/gespraech-mit-aroa-moreno-dur%C3%A1n?cHash=33ce9000d538e815ceea890a360d51c2",
-      "status": "CONFIRMED"
-    },
     {
       "source_id": "rosalux",
       "title": "Gegenargument. Ein Argumentations- und Haltungstraining",
@@ -133,7 +122,7 @@
       "location": "Plauen, Ort wird nach Anmeldung bekannt gegeben 08523 Plauen",
       "city": "Plauen",
       "description": "Mit Bienz Hammer und Melani Klarić Eine Veranstaltung der Fraktion Die Linke/Grüne im Kreistag Vogtland und der Rosa-Luxemburg-Stiftung Sachsen „Habe ich das grade richtig verstanden?“ Rechte und diskriminierende Äußerungen begegnen uns in alltäglichen Situationen – sei es durch Bekannte, Familie, Kolleg*innen, im öffentlichen, privaten oder digitalen Raum. Wir alle kennen diese Situationen in denen uns unklar ist, wie wir uns am besten verhalten sollen: „Macht es Sinn, jetzt zu diskutieren – oder habe ich noch andere Handlungsoptionen?“. „War das gerade diskriminierend?“ und „Soll ich etwas sagen?“. Überall in der Gesellschaft sind wir mit Herausforderungen im Umgang mit rechten und diskriminierenden Positionen konfrontiert – und manchmal",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/O9MH1/gegenargument-ein-argumentations--und-haltungstraining?cHash=242de82f4e760bd6fe0fc0a8a9275c02",
+      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/O9MH1/gegenargument-ein-argumentations--und-haltungstraining?cHash=86924b486ef4c02f0cf7ed82ea9883e9",
       "status": "CONFIRMED"
     },
     {
