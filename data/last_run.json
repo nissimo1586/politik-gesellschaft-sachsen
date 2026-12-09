@@ -1,14 +1,14 @@
 {
-  "at": "2026-12-08T17:48:51.218280+01:00",
+  "at": "2026-12-09T20:02:14.195056+01:00",
   "counts": {
     "Chemnitz": 1,
     "Leipzig": 1,
     "Dresden": 0
   },
-  "total": 12,
+  "total": 13,
   "sources": {
     "kreuzer": "nur manuelle Erfassung",
-    "daks": "10 validierte Termine",
+    "daks": "11 validierte Termine",
     "weiterdenken": "keine validierten Termine",
     "rosalux": "2 validierte Termine",
     "bund": "keine validierten Termine",
