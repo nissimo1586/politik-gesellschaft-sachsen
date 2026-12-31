@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T13:54:53.053339+01:00",
+  "at": "2026-12-31T14:13:08.894285+01:00",
   "counts": {
     "Chemnitz": 0,
     "Leipzig": 1,
@@ -16,7 +16,7 @@
     "azconni": "keine validierten Termine",
     "conneisland": "keine validierten Termine",
     "mittendrin": "keine validierten Termine",
-    "kaffeesatz": "keine validierten Termine",
+    "kaffeesatz": "Abruf fehlgeschlagen",
     "ig_chemnitz_nazifrei": "nur manuelle Erfassung",
     "ig_handinhand": "nur manuelle Erfassung",
     "ig_talschock": "nur manuelle Erfassung",
