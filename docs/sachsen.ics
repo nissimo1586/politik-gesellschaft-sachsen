@@ -7,7 +7,7 @@ X-WR-CALNAME:Politik & Gesellschaft – Sachsen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6991bd6dd4dbe5a77ca6ee84@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:[Leipzig] Charmanter Umgang mit Widerstand
@@ -29,8 +29,32 @@ STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/umgang-mit-widerstand_le/
 END:VEVENT
 BEGIN:VEVENT
+UID:9c5b68222cc298b173204054@politik-gesellschaft-sachsen
+DTSTAMP:20270101T134415Z
+DTSTART:20270112T170000Z
+DTEND:20270112T193000Z
+SUMMARY:[Online] Seminar : Marx für Alle (Dreiteilige Online-Reihe)
+LOCATION:Online
+DESCRIPTION:Marx für Alle! Karl Marx’ Analyse des Kapitalismus und seine
+  Kritik daran sind bis heute die wichtigste Grundlage für ein linkes Vers
+ tändnis des herrschenden Wirtschafts- und Gesellschaftssystems und einer 
+ linken Kritik daran. Ziel des Seminars ist es\, Marx’ Theorie für Einst
+ eiger_innen verständlich und diskutierbar zu machen. Dabei wird kein Vorw
+ issen über die ökonomische Theorie von Marx oder anderen Autor_innen vor
+ ausgesetzt. Ausgehend von verschiedenen Fragen schauen wir uns grundlegend
+ e Ideen und Konzepte von Marx’ Theorie an\, unter anderem: Was macht die
+  kapitalistische Produktionsweise aus und welche Produktionsweisen gibt es
+  noch? Wie wird Geld zu Kapital? Welche Rolle spielen Klassen und Klassenk
+ ampf? Warum sind Krisen unausweichli\n\nQuelle: https://sachsen.rosalux.de
+ /veranstaltung/es_detail/4OPYV/marx-fuer-alle-dreiteilige-online-reihe?cHa
+ sh=632a4278e51ee596204a758f946c0434
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/4OPYV/marx-fuer-alle
+ -dreiteilige-online-reihe?cHash=632a4278e51ee596204a758f946c0434
+END:VEVENT
+BEGIN:VEVENT
 UID:4d62e0a9da195636f88ae107@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270116T150000Z
 DTEND:20270116T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Res
@@ -53,7 +77,7 @@ URL:https://daks-sachsen.de/event/ressourcen-und-resilienz/
 END:VEVENT
 BEGIN:VEVENT
 UID:5d0161720bf998a262fc0022@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270123T090000Z
 DTEND:20270123T160000Z
 SUMMARY:[Pirna] Von der Idee zur Öffent­lichkeit: Wie kommu­nal­po­li
@@ -77,8 +101,33 @@ URL:https://daks-sachsen.de/event/von-der-idee-zur-oeffentlichkeit-wie-komm
  unalpolitische-themen-menschen-erreichen/
 END:VEVENT
 BEGIN:VEVENT
+UID:0c537e1ec4dda3cbf0cee539@politik-gesellschaft-sachsen
+DTSTAMP:20270101T134415Z
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+SUMMARY:[Leipzig] Anspruch und Bedingung kritischer Erinnerung.
+LOCATION:Stadtbibliothek Leipzig "Huldreich Groß"-Saal Wilhelm-Leuschner-P
+ latz 10-11 04107 Leipzig
+DESCRIPTION:Die "Zukunft der Erinnerung" wird unter Historiker*innen\, poli
+ tischen Bildner*innen und Vertreter*innen einer staatlichen Erinnerungspol
+ itik in den letzten Jahren verstärkt debattiert. Mit der im November 2025
+  neu vorgelegten Gedenkstättenkonzeption des Bundes gelangte die Diskussi
+ on um die Erinnerung an Gewaltverbrechen des Nationalsozialismus an einen 
+ neuen Höhepunkt. Zunehmend geht es hierbei auch um die Frage\, wie sehr d
+ er gesellschaftliche Rechtsruck die politische Bildungsarbeit\, insbesonde
+ re in Gedenkstätten und Erinnerungsorten\, erschwert und offen infrage st
+ ellt. Die Kernfrage nach der Rolle von Gedenkstätten - heute und in Zukun
+ ft - wird jedoch erstaunlich selten öffentlich verhandelt. Dabei ist die 
+ Geschichte der deutschen Erinne\n\nQuelle: https://sachsen.rosalux.de/vera
+ nstaltung/es_detail/PLWQC/anspruch-und-bedingung-kritischer-erinnerung?cHa
+ sh=7c8cfa65fdff0333e0227a0465f75972
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/PLWQC/anspruch-und-b
+ edingung-kritischer-erinnerung?cHash=7c8cfa65fdff0333e0227a0465f75972
+END:VEVENT
+BEGIN:VEVENT
 UID:d00f4e5b2aa6c3c2ebfb686c@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270129T170000Z
 DTEND:20270129T200000Z
 SUMMARY:[Online] Rhetorik auf den Punkt gebracht: Frei sprechen
@@ -100,7 +149,7 @@ URL:https://daks-sachsen.de/event/frei-reden/
 END:VEVENT
 BEGIN:VEVENT
 UID:b4f5554d56d5eb77e3702802@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270220T150000Z
 DTEND:20270220T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Mot
@@ -123,7 +172,7 @@ URL:https://daks-sachsen.de/event/motivation-und-handlungsspielraeume/
 END:VEVENT
 BEGIN:VEVENT
 UID:0441adb489a66ae4b382422c@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270313T150000Z
 DTEND:20270313T170000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Rol
@@ -147,7 +196,7 @@ URL:https://daks-sachsen.de/event/rollen-und-dynamiken/
 END:VEVENT
 BEGIN:VEVENT
 UID:d7c688d1baf374c56404d733@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270318T170000Z
 DTEND:20270318T200000Z
 SUMMARY:[Online] Mit den richtigen Worten überzeugen: Framing in der Kommu
@@ -170,7 +219,7 @@ URL:https://daks-sachsen.de/event/framing/
 END:VEVENT
 BEGIN:VEVENT
 UID:aefbf879d593e6912a8fd041@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270413T150000Z
 DTEND:20270413T173000Z
 SUMMARY:[Online] Mein Mandat und ich: Themen setzen\, Anträge entwickeln\,
@@ -193,7 +242,7 @@ URL:https://daks-sachsen.de/event/themen-setzen/
 END:VEVENT
 BEGIN:VEVENT
 UID:a6f803556cc8d83280dda9fd@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270414T160000Z
 DTEND:20270414T190000Z
 SUMMARY:[Online] KI in der Kommu­nal­po­litik: Künst­liche Intel­lige
@@ -216,7 +265,7 @@ URL:https://daks-sachsen.de/event/ki-kompetent-nutzen/
 END:VEVENT
 BEGIN:VEVENT
 UID:c8bb2ecb1346a2e7b973761d@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270417T140000Z
 DTEND:20270417T160000Z
 SUMMARY:[Plauen] Frauen gestalten Demokratie und Kommu­nal­po­litik: Hal
@@ -239,7 +288,7 @@ URL:https://daks-sachsen.de/event/haltung-und-nachhaltige-wirksamkeit/
 END:VEVENT
 BEGIN:VEVENT
 UID:a67c6eb3f1c2fe555b8dd442@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270429T160000Z
 DTEND:20270429T190000Z
 SUMMARY:[Online] Rhetorik auf den Punkt gebracht: Erfolg­reich Fragen stel

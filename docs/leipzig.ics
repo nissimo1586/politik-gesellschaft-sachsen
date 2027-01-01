@@ -7,7 +7,7 @@ X-WR-CALNAME:Politik & Gesellschaft – Leipzig
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
 UID:6991bd6dd4dbe5a77ca6ee84@politik-gesellschaft-sachsen
-DTSTAMP:20261231T131308Z
+DTSTAMP:20270101T134415Z
 DTSTART:20270111T160000Z
 DTEND:20270111T190000Z
 SUMMARY:[Leipzig] Charmanter Umgang mit Widerstand
@@ -27,5 +27,30 @@ DESCRIPTION:Du erlebst in deiner kommu­nal­po­li­ti­schen oder ehren­
  lle: https://daks-sachsen.de/event/umgang-mit-widerstand_le/
 STATUS:CONFIRMED
 URL:https://daks-sachsen.de/event/umgang-mit-widerstand_le/
+END:VEVENT
+BEGIN:VEVENT
+UID:0c537e1ec4dda3cbf0cee539@politik-gesellschaft-sachsen
+DTSTAMP:20270101T134415Z
+DTSTART:20270125T170000Z
+DTEND:20270125T190000Z
+SUMMARY:[Leipzig] Anspruch und Bedingung kritischer Erinnerung.
+LOCATION:Stadtbibliothek Leipzig "Huldreich Groß"-Saal Wilhelm-Leuschner-P
+ latz 10-11 04107 Leipzig
+DESCRIPTION:Die "Zukunft der Erinnerung" wird unter Historiker*innen\, poli
+ tischen Bildner*innen und Vertreter*innen einer staatlichen Erinnerungspol
+ itik in den letzten Jahren verstärkt debattiert. Mit der im November 2025
+  neu vorgelegten Gedenkstättenkonzeption des Bundes gelangte die Diskussi
+ on um die Erinnerung an Gewaltverbrechen des Nationalsozialismus an einen 
+ neuen Höhepunkt. Zunehmend geht es hierbei auch um die Frage\, wie sehr d
+ er gesellschaftliche Rechtsruck die politische Bildungsarbeit\, insbesonde
+ re in Gedenkstätten und Erinnerungsorten\, erschwert und offen infrage st
+ ellt. Die Kernfrage nach der Rolle von Gedenkstätten - heute und in Zukun
+ ft - wird jedoch erstaunlich selten öffentlich verhandelt. Dabei ist die 
+ Geschichte der deutschen Erinne\n\nQuelle: https://sachsen.rosalux.de/vera
+ nstaltung/es_detail/PLWQC/anspruch-und-bedingung-kritischer-erinnerung?cHa
+ sh=7c8cfa65fdff0333e0227a0465f75972
+STATUS:CONFIRMED
+URL:https://sachsen.rosalux.de/veranstaltung/es_detail/PLWQC/anspruch-und-b
+ edingung-kritischer-erinnerung?cHash=7c8cfa65fdff0333e0227a0465f75972
 END:VEVENT
 END:VCALENDAR

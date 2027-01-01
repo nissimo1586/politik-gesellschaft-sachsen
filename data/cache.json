@@ -127,13 +127,24 @@
   "rosalux": [
     {
       "source_id": "rosalux",
-      "title": "Mit Vergesellschaftung raus aus der Vielfachkrise?",
-      "start": "2026-12-15T18:00:00+01:00",
-      "end": "2026-12-15T20:00:00+01:00",
-      "location": "Subbotnik Vettersstraße 34a 09126 Chemnitz",
-      "city": "Chemnitz",
-      "description": "Mit Sabine Nuss (Politikwissenschaftlerin), Moderation: André Dobrig (Diplom-Sozialpädagoge, Stadtrat Die Linke Chemnitz) Ökonomische Krisen und der Abbau öffentlicher Leistungen führen zu sozialer Unsicherheit. Das prägt den Alltag vieler Menschen. Zugleich erstarkt die politische Rechte. Doch wie hängt beides zusammen? Welche Möglichkeiten und Grenzen hat staatliche Sozialpolitik angesichts verschärfter Standortkonkurrenz im globalen Kapitalismus? Und inwiefern ist der Kampf für die Vergesellschaftung von Produktionsmitteln, Grund und Boden sowie Naturschätzen eine notwendige Ergänzung sozialpolitischer Kämpfe und zugleich ein möglicher Einstieg in einen grundlegenden Wandel hin zu einer sozialökologischen Gesellschaftsform? Diese Maßnahm",
-      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/QWCM3/mit-vergesellschaftung-raus-aus-der-vielfachkrise?cHash=f4d48ab5d570c8cc3f94e6a7adbe5161",
+      "title": "Seminar : Marx für Alle (Dreiteilige Online-Reihe)",
+      "start": "2027-01-12T18:00:00+01:00",
+      "end": "2027-01-12T20:30:00+01:00",
+      "location": "Online",
+      "city": "Online",
+      "description": "Marx für Alle! Karl Marx’ Analyse des Kapitalismus und seine Kritik daran sind bis heute die wichtigste Grundlage für ein linkes Verständnis des herrschenden Wirtschafts- und Gesellschaftssystems und einer linken Kritik daran. Ziel des Seminars ist es, Marx’ Theorie für Einsteiger_innen verständlich und diskutierbar zu machen. Dabei wird kein Vorwissen über die ökonomische Theorie von Marx oder anderen Autor_innen vorausgesetzt. Ausgehend von verschiedenen Fragen schauen wir uns grundlegende Ideen und Konzepte von Marx’ Theorie an, unter anderem: Was macht die kapitalistische Produktionsweise aus und welche Produktionsweisen gibt es noch? Wie wird Geld zu Kapital? Welche Rolle spielen Klassen und Klassenkampf? Warum sind Krisen unausweichli",
+      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/4OPYV/marx-fuer-alle-dreiteilige-online-reihe?cHash=632a4278e51ee596204a758f946c0434",
+      "status": "CONFIRMED"
+    },
+    {
+      "source_id": "rosalux",
+      "title": "Anspruch und Bedingung kritischer Erinnerung.",
+      "start": "2027-01-25T18:00:00+01:00",
+      "end": "2027-01-25T20:00:00+01:00",
+      "location": "Stadtbibliothek Leipzig \"Huldreich Groß\"-Saal Wilhelm-Leuschner-Platz 10-11 04107 Leipzig",
+      "city": "Leipzig",
+      "description": "Die \"Zukunft der Erinnerung\" wird unter Historiker*innen, politischen Bildner*innen und Vertreter*innen einer staatlichen Erinnerungspolitik in den letzten Jahren verstärkt debattiert. Mit der im November 2025 neu vorgelegten Gedenkstättenkonzeption des Bundes gelangte die Diskussion um die Erinnerung an Gewaltverbrechen des Nationalsozialismus an einen neuen Höhepunkt. Zunehmend geht es hierbei auch um die Frage, wie sehr der gesellschaftliche Rechtsruck die politische Bildungsarbeit, insbesondere in Gedenkstätten und Erinnerungsorten, erschwert und offen infrage stellt. Die Kernfrage nach der Rolle von Gedenkstätten - heute und in Zukunft - wird jedoch erstaunlich selten öffentlich verhandelt. Dabei ist die Geschichte der deutschen Erinne",
+      "url": "https://sachsen.rosalux.de/veranstaltung/es_detail/PLWQC/anspruch-und-bedingung-kritischer-erinnerung?cHash=7c8cfa65fdff0333e0227a0465f75972",
       "status": "CONFIRMED"
     }
   ],

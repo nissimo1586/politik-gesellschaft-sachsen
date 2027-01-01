@@ -1,22 +1,22 @@
 {
-  "at": "2026-12-31T14:13:08.894285+01:00",
+  "at": "2027-01-01T14:44:15.390339+01:00",
   "counts": {
     "Chemnitz": 0,
-    "Leipzig": 1,
+    "Leipzig": 2,
     "Dresden": 0
   },
-  "total": 11,
+  "total": 13,
   "sources": {
     "kreuzer": "nur manuelle Erfassung",
     "daks": "11 validierte Termine",
     "weiterdenken": "keine validierten Termine",
-    "rosalux": "keine validierten Termine",
+    "rosalux": "2 validierte Termine",
     "bund": "keine validierten Termine",
     "abl": "keine validierten Termine",
     "azconni": "keine validierten Termine",
     "conneisland": "keine validierten Termine",
     "mittendrin": "keine validierten Termine",
-    "kaffeesatz": "Abruf fehlgeschlagen",
+    "kaffeesatz": "keine validierten Termine",
     "ig_chemnitz_nazifrei": "nur manuelle Erfassung",
     "ig_handinhand": "nur manuelle Erfassung",
     "ig_talschock": "nur manuelle Erfassung",
